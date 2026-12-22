@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/api/">
+    <Project Path="api/FareFlow.Api/FareFlow.Api.csproj" />
+  </Folder>
+  <Folder Name="/api/Booking/">
+    <Project Path="api/Booking/Booking.Contracts/Booking.Contracts.csproj" />
+    <Project Path="api/Booking/Booking/Booking.csproj" />
+  </Folder>
+  <Folder Name="/api/FlightSearch/">
+    <Project Path="api/FlightSearch/FlightSearch.Contracts/FlightSearch.Contracts.csproj" />
+    <Project Path="api/FlightSearch/FlightSearch/FlightSearch.csproj" />
+  </Folder>
+</Solution>
