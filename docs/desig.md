@@ -151,10 +151,3 @@ sequenceDiagram
 | Booking survives heavy search load | Run 100 searches per booking under load | 95% of bookings finish within 1 second |
 | Money is never spent twice | Send simultaneous bookings against a balance that covers only one | Exactly one succeeds |
 | A slow or failed airline never loses a booking or money | Make the simulator time out during ticketing | The booking stays `Pending`, then resolves to the correct result |
-
-## Risks and open questions
-- Redis: single instance for development; replica with automatic failover in production.
-- Selected offers are saved to the database, so bookings in progress don't depend on Redis.
-- If Redis is down, new bookings are refused with a clear message.
-- Should service charges and markdowns support Exclusive mode? Assumed yes.
-- What are the airline eligibility rules?
